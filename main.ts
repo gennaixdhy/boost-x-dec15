@@ -46,6 +46,9 @@ for (const entry of posts) {
   if (handle === "makefunai") {
     refuse("make.fun's own posts cannot be entered");
   }
+  if (handle !== "74gennaixdhy") {
+    refuse("this edition is entered by @74gennaixdhy only");
+  }
   if (account === null) {
     account = handle;
   } else if (handle !== account) {
